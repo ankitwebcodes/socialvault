@@ -1,0 +1,11 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>SocialVault</title><link rel="stylesheet" href="popup.css"></head>
+<body><header><img src="icons/48.png" alt="" width="26" height="26"><strong>SocialVault</strong><span id="profile"></span></header>
+<section id="msg" hidden><h1></h1><p></p></section>
+<form id="form" hidden autocomplete="off">
+<div class="who"><img id="pic" alt="" hidden><div><h1 id="name"></h1><p id="handle"></p></div></div>
+<label>Email<input id="email" type="email" autocomplete="off" placeholder="Email used for this account"></label>
+<label><span>X password <i>optional</i></span><input id="xPassword" type="password" autocomplete="new-password"></label>
+<label><span>Email password <i>optional</i></span><input id="emailPassword" type="password" autocomplete="new-password"></label>
+<label><span>Note <i>optional</i></span><input id="notes" autocomplete="off"></label>
+<button id="save">Save to vault</button><p id="result" role="status"></p></form>
+<footer>Saved on this computer only.</footer><script src="popup.js"></script></body></html>

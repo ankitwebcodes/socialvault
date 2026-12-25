@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "SocialVault Collector",
+  "version": "1.0.0",
+  "description": "Sends your X account details to the SocialVault app on this computer. Nothing goes online.",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEApltb4w2zIXsAmHsa0kpuKtFSLLT47OenRHClMGsXGjBV6Jed4Dc/QEPs/57XD3k+H9v4gtw80r6cXNB8E1Mscm/SYSaXLA+tNnZF5betVFYnGpVymoxdz2FLdlisLWuexaNWyZIygShbwbSSxMXMxqpuOkMxqTjUw2aaOnNF75tScI+VIgeNWXUHysreS2Pvq4XrjVfLw45fSxzAm6gCpkqNzaBxQdgXo8zeW+hDW26eiI2ol1JgaQlSslZxZjn3CzD8irI4EdMFIFBzli9hwSll7i/SJi/FT+cF+giZC9O/E5E7u8IVWO2RZIUmlEw8VaUA74zRWA7cPfftulaSVwIDAQAB",
+  "minimum_chrome_version": "116",
+  "icons": { "48": "icons/48.png", "128": "icons/128.png" },
+  "action": { "default_popup": "popup.html", "default_icon": { "48": "icons/48.png", "128": "icons/128.png" } },
+  "background": { "service_worker": "background.js" },
+  "permissions": ["storage", "scripting", "identity", "identity.email"],
+  "host_permissions": ["https://x.com/*", "https://twitter.com/*", "https://pbs.twimg.com/*", "http://127.0.0.1/*"],
+  "content_scripts": [
+    { "matches": ["https://x.com/*", "https://twitter.com/*"], "js": ["x.js"], "run_at": "document_idle" },
+    { "matches": ["http://127.0.0.1/*"], "js": ["link.js"], "run_at": "document_end" }
+  ]
+}

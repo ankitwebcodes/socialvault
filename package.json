@@ -1,0 +1,14 @@
+{
+  "name": "socialvault",
+  "version": "1.2.0",
+  "private": true,
+  "description": "A private, on-device vault for your X (Twitter) accounts. No cloud.",
+  "license": "MIT",
+  "scripts": {
+    "start": "electron app",
+    "test": "node test/unit.js"
+  },
+  "devDependencies": {
+    "electron": "45.8.2"
+  }
+}

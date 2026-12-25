@@ -1,0 +1,10 @@
+node_modules/
+build/mac/
+build/win/
+build/*.zip
+build/*.png
+build/*.icns
+build/ext.pem
+*.svault
+.DS_Store
+shots/
